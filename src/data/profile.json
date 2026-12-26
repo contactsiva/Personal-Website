@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "1.0.0",
+  "site": {
+    "domain": "siva.psynexus.com",
+    "url": "https://siva.psynexus.com",
+    "title": "Siva B. — Research Scholar, Psychologist & Founder of Psy Nexus",
+    "description": "Personal academic portfolio of Siva B., Ph.D. Research Scholar at the University of Madras, Project Assistant (TNCMRG), Founder Director of Psy Nexus, and Q1 journal reviewer specializing in psychometrics, cognitive psychology, and computational psychology.",
+    "cvPath": "/cv/Siva-B-CV.pdf",
+    "cvFileName": "Siva-B-Academic-CV.pdf",
+    "lastUpdated": "2026-12"
+  },
+  "identity": {
+    "name": "Siva B.",
+    "displayName": "Siva B",
+    "monogram": "SB",
+    "role": "Research Scholar & Psychologist",
+    "affiliation": "Department of Psychology, University of Madras",
+    "location": "Chennai, Tamil Nadu, India",
+    "tagline": "Investigating the architecture of cognition, psychometrics, and human well-being through empirical rigor and clinical practice.",
+    "heroLabels": [
+      "Ph.D. Research Scholar",
+      "TNCMRG Project Assistant",
+      "Founder, Psy Nexus",
+      "Q1 Journal Reviewer"
+    ],
+    "availability": "Open to research collaborations, invited lectures & peer-review inquiries"
+  },
+  "contact": {
+    "email": "siva@psynexus.com",
+    "phone": "+91 94456 69763",
+    "phoneHref": "tel:+919445669763",
+    "location": "Chennai, India",
+    "profiles": [
+      {
+        "id": "orcid",
+        "label": "ORCID",
+        "handle": "0009-0002-4389-2929",
+        "url": "https://orcid.org/0009-0002-4389-2929"
+      },
+      {
+        "id": "scholar",
+        "label": "Google Scholar",
+        "handle": "Citations & Index",
+        "url": "https://scholar.google.com/citations?user=xgoD4mEAAAAJ&hl=en"
+      },
+      {
+        "id": "researchgate",
+        "label": "ResearchGate",
+        "handle": "Siva-B-3",
+        "url": "https://www.researchgate.net/profile/Siva-B-3"
+      },
+      {
+        "id": "academia",
+        "label": "Academia.edu",
+        "handle": "SivaB56",
+        "url": "https://independent.academia.edu/SivaB56"
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "handle": "in/sivapsychologist",
+        "url": "https://www.linkedin.com/in/sivapsychologist/"
+      },
+      {
+        "id": "psynexus",
+        "label": "Psy Nexus",
+        "handle": "psynexus.com",
+        "url": "https://www.psynexus.com"
+      },
+      {
+        "id": "legacy-site",
+        "label": "Academic Archive",
+        "handle": "Google Sites",
+        "url": "https://sites.google.com/view/sivapsychologist"
+      }
+    ]
+  },
+  "profile": {
+    "sectionEyebrow": "01 / Profile",
+    "headline": "Bridging quantitative measurement, clinical science, and human meaning.",
+    "lead": "Siva B. is a Ph.D. Research Scholar in the Department of Psychology at the University of Madras, Project Assistant on a TNCMRG-funded research initiative, and Founder Director of Psy Nexus — a psychology research and therapy initiative.",
+    "paragraphs": [
+      "Trained in Counselling Psychology at the University of Madras and Psychology at Presidency College, Chennai, Siva's work sits at the intersection of empirical research design, psychometric precision, and evidence-based therapeutic practice including intensive Beck Institute CBT and REBT training.",
+      "Across peer-reviewed publications in Scopus-indexed Q1 and international journals, postgraduate teaching, national workshops on statistical analysis, and ad hoc peer review for Taylor & Francis and Springer Nature journals, his inquiry advances rigorous, culturally grounded psychological science in India and beyond."
+    ],
+    "philosophy": {
+      "label": "Research Philosophy",
+      "quote": "Sound psychological theory requires instruments that measure honestly, mixed methods that listen deeply, and interventions that translate from journal pages into lived resilience."
+    },
+    "metrics": [
+      { "value": "7", "label": "Peer-Reviewed Publications" },
+      { "value": "3×", "label": "UGC-NET Qualified" },
+      { "value": "2×", "label": "Best Paper Awards" },
+      { "value": "3", "label": "Q1 Journals Reviewed" },
+      { "value": "13", "label": "Conferences & Presentations" },
+      { "value": "6", "label": "Invited Talks & Workshops" }
+    ]
+  },
+  "portrait": {
+    "enabled": false,
+    "src": "",
+    "alt": "Portrait of Siva B.",
+    "note": "Drop a portrait image into public/images/ and update profile.json to display it here."
+  },
+  "reference": {
+    "name": "Dr. S. Sasikala",
+    "role": "Assistant Professor and Head i/c",
+    "department": "Department of Counselling Psychology",
+    "institution": "University of Madras, Chepauk Campus, Chennai, India",
+    "phone": "+91 8754767274",
+    "email": "drsasikalapsy@gmail.com"
+  },
+  "sections": [
+    { "id": "profile", "label": "Profile", "visible": true, "order": 1 },
+    { "id": "journey", "label": "Journey", "visible": true, "order": 2 },
+    { "id": "interests", "label": "Research", "visible": true, "order": 3 },
+    { "id": "projects", "label": "Projects", "visible": true, "order": 4 },
+    { "id": "publications", "label": "Publications", "visible": true, "order": 5 },
+    { "id": "teaching", "label": "Teaching", "visible": true, "order": 6 },
+    { "id": "achievements", "label": "Awards", "visible": true, "order": 7 },
+    { "id": "contributions", "label": "Contributions", "visible": true, "order": 8 },
+    { "id": "contact", "label": "Contact", "visible": true, "order": 9 }
+  ]
+}

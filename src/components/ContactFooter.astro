@@ -1,0 +1,136 @@
+---
+import { getProfile } from '@/lib/content';
+
+const { contact, identity, reference, site } = getProfile();
+---
+
+<section class="section" id="contact" aria-labelledby="contact-heading">
+  <div class="container">
+    <div class="contact-hero reveal">
+      <div>
+        <span class="section-eyebrow" style="margin-bottom:1.15rem;">09 / Contact</span>
+        <h2 class="contact-display" id="contact-heading">
+          Let&rsquo;s <em>collaborate</em> on meaningful inquiry.
+        </h2>
+        <p class="section-subtitle" style="margin-top:1.35rem;">
+          {identity.availability}. Reach out directly for research partnerships, keynote invitations, statistical workshops, peer-review correspondence, or clinical inquiries via Psy Nexus.
+        </p>
+      </div>
+
+      <div class="contact-direct">
+        <div class="contact-row">
+          <div>
+            <span class="contact-row__label">Direct Email</span>
+            <a href={`mailto:${contact.email}`} class="contact-row__value">
+              {contact.email}
+            </a>
+          </div>
+          <button
+            type="button"
+            class="btn btn--ghost btn--sm"
+            id="copy-email-btn"
+            data-email={contact.email}
+            aria-label="Copy email address"
+          >
+            Copy
+          </button>
+        </div>
+
+        <a href={contact.phoneHref} class="contact-row">
+          <div>
+            <span class="contact-row__label">Telephone</span>
+            <span class="contact-row__value" style="font-family:var(--font-mono);font-size:0.94rem;">
+              {contact.phone}
+            </span>
+          </div>
+          <span class="badge-mono">Call</span>
+        </a>
+
+        <a href={site.cvPath} download={site.cvFileName} class="contact-row">
+          <div>
+            <span class="contact-row__label">Curriculum Vitae</span>
+            <span class="contact-row__value">Download Academic CV (PDF)</span>
+          </div>
+          <span class="badge-mono badge-mono--cyan">PDF &darr;</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="profiles-grid reveal" aria-label="Academic and professional profiles">
+      {contact.profiles.map((item) => (
+        <a
+          href={item.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="profile-link-card"
+        >
+          <div>
+            <div class="profile-link-card__label">{item.label}</div>
+            <div class="profile-link-card__handle">{item.handle}</div>
+          </div>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:var(--accent-cyan);flex-shrink:0;" aria-hidden="true">
+            <line x1="7" y1="17" x2="17" y2="7" />
+            <polyline points="7 7 17 7 17 17" />
+          </svg>
+        </a>
+      ))}
+    </div>
+
+    <div class="reference-box reveal">
+      <div>
+        <span class="section-eyebrow" style="margin-bottom:0.55rem;">Academic Reference</span>
+        <p style="font-family:var(--font-serif);font-size:1.5rem;color:var(--text-primary);line-height:1.2;">
+          {reference.name}
+        </p>
+        <p style="font-size:0.88rem;color:var(--text-secondary);margin-top:0.2rem;">
+          {reference.role} · {reference.department}
+        </p>
+        <p style="font-size:0.84rem;color:var(--text-muted);">
+          {reference.institution}
+        </p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:0.65rem;">
+        <a href={`mailto:${reference.email}`} class="btn btn--ghost btn--sm">
+          {reference.email}
+        </a>
+        <a href={`tel:${reference.phone.replace(/\s+/g, '')}`} class="btn btn--ghost btn--sm" style="font-family:var(--font-mono);">
+          {reference.phone}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div>
+      &copy; {new Date().getFullYear()} {identity.name} &mdash; All academic records accurately sourced from CV.
+    </div>
+    <div style="display:flex;align-items:center;gap:1.25rem;">
+      <span class="site-footer__mono">{site.domain}</span>
+      <a href="#top" class="btn btn--ghost btn--sm" aria-label="Back to top">
+        Back to top &uarr;
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const copyBtn = document.getElementById('copy-email-btn');
+  copyBtn?.addEventListener('click', async () => {
+    const email = copyBtn.getAttribute('data-email');
+    if (!email) return;
+    try {
+      await navigator.clipboard.writeText(email);
+      copyBtn.textContent = 'Copied';
+      (window as unknown as { showPortfolioToast?: (msg: string) => void }).showPortfolioToast?.(
+        `Copied ${email}`
+      );
+      window.setTimeout(() => {
+        copyBtn.textContent = 'Copy';
+      }, 1800);
+    } catch {
+      window.location.href = `mailto:${email}`;
+    }
+  });
+</script>

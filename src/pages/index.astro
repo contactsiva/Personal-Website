@@ -1,0 +1,173 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import Navbar from '@/components/Navbar.astro';
+import Hero from '@/components/Hero.astro';
+import Profile from '@/components/Profile.astro';
+import AcademicTimeline from '@/components/AcademicTimeline';
+import ResearchInterests from '@/components/ResearchInterests';
+import ResearchProjects from '@/components/ResearchProjects';
+import PublicationsArchive from '@/components/PublicationsArchive';
+import TeachingSection from '@/components/TeachingSection';
+import { AchievementsGrid, ContributionsGrid } from '@/components/AchievementsAndContributions';
+import ContactFooter from '@/components/ContactFooter.astro';
+import {
+  getJourney,
+  getResearch,
+  getProjects,
+  getPublications,
+  getTeaching,
+  getAchievements,
+} from '@/lib/content';
+
+const journey = getJourney();
+const research = getResearch();
+const projects = getProjects();
+const publications = getPublications();
+const teaching = getTeaching();
+const achievements = getAchievements();
+---
+
+<Layout>
+  <Navbar />
+
+  <main id="main-content">
+    <Hero />
+
+    <Profile />
+
+    <!-- 02 / Academic Journey -->
+    <section class="section" id="journey" aria-labelledby="journey-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Academic Journey</span>
+          <h2 class="section-title" id="journey-heading">
+            Education &amp; professional <em>trajectory.</em>
+          </h2>
+          <p class="section-subtitle">
+            From undergraduate psychology at Presidency College to doctoral scholarship, TNCMRG research, university teaching, and founding Psy Nexus.
+          </p>
+        </div>
+
+        <div class="reveal">
+          <AcademicTimeline data={journey} client:visible />
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Research Interests -->
+    <section class="section" id="interests" aria-labelledby="interests-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Research Interests</span>
+          <h2 class="section-title" id="interests-heading">
+            Core domains &amp; methodological <em>toolkit.</em>
+          </h2>
+          <p class="section-subtitle">
+            Select a domain to inspect the methods, analytical frameworks, and software instruments supporting each line of inquiry.
+          </p>
+        </div>
+
+        <div class="reveal">
+          <ResearchInterests data={research} client:visible />
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Research Projects -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Research Projects</span>
+          <h2 class="section-title" id="projects-heading">
+            Funded inquiry, initiatives &amp; <em>syntheses.</em>
+          </h2>
+          <p class="section-subtitle">
+            Highlighting the CMRG-funded project at the University of Madras, Psy Nexus, and key empirical, systematic review, and bibliometric studies.
+          </p>
+        </div>
+
+        <div class="reveal">
+          <ResearchProjects data={projects} client:visible />
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Publications -->
+    <section class="section" id="publications" aria-labelledby="publications-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Publications</span>
+          <h2 class="section-title" id="publications-heading">
+            Peer-reviewed <em>archive.</em>
+          </h2>
+          <p class="section-subtitle">
+            Search across titles, journals, authors, and topics. Filter by year, methodology, or first-authorship, open live DOIs, or copy formatted citations in one click.
+          </p>
+        </div>
+
+        <div class="reveal">
+          <PublicationsArchive publications={publications} client:visible />
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Teaching & Workshops -->
+    <section class="section" id="teaching" aria-labelledby="teaching-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / Teaching &amp; Workshops</span>
+          <h2 class="section-title" id="teaching-heading">
+            Instruction, invited talks &amp; <em>conferences.</em>
+          </h2>
+          <p class="section-subtitle">
+            University of Madras teaching appointments, national resource-person workshops on SPSS and scientific writing, and 13 conference records.
+          </p>
+        </div>
+
+        <div class="reveal">
+          <TeachingSection data={teaching} client:visible />
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / Achievements -->
+    <section class="section" id="achievements" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 / Achievements</span>
+          <h2 class="section-title" id="achievements-heading">
+            National qualifications &amp; <em>honors.</em>
+          </h2>
+          <p class="section-subtitle">
+            Sustained national qualification across UGC-NET and GATE alongside international Best Research Paper Awards.
+          </p>
+        </div>
+
+        <div class="reveal">
+          <AchievementsGrid data={achievements} client:visible />
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 / Academic Contributions -->
+    <section class="section" id="contributions" aria-labelledby="contributions-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">08 / Academic Contributions</span>
+          <h2 class="section-title" id="contributions-heading">
+            Reviewing, memberships &amp; <em>credentials.</em>
+          </h2>
+          <p class="section-subtitle">
+            Scopus-indexed Q1 journal reviewing and editorial service, professional academy memberships, intensive Beck Institute CBT training, and continuing certifications.
+          </p>
+        </div>
+
+        <div class="reveal">
+          <ContributionsGrid data={achievements} client:visible />
+        </div>
+      </div>
+    </section>
+
+    <ContactFooter />
+  </main>
+</Layout>

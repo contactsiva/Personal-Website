@@ -1,0 +1,215 @@
+{
+  "teaching": [
+    {
+      "id": "teach-ft",
+      "role": "Guest Lecturer (Full Time)",
+      "program": "Postgraduate · M.Sc. Counselling Psychology",
+      "institution": "Department of Counselling Psychology, University of Madras",
+      "period": "July 2025 – March 2026",
+      "subjects": [
+        "Quantitative and Qualitative methods in Research",
+        "Psychological Assessments",
+        "Seminar and Publications",
+        "Workplace Counselling",
+        "Advance Statistics for Social Sciences",
+        "Psychometrics"
+      ]
+    },
+    {
+      "id": "teach-ide",
+      "role": "Guest Lecturer (Part Time)",
+      "program": "Undergraduate & Postgraduate · Distance Education (MS Teams & Offline)",
+      "institution": "Institute of Distance Education, University of Madras",
+      "period": "March 2025 – March 2026",
+      "subjects": [
+        "Research Methodology",
+        "Psychological Assessments",
+        "Supervised Clinical Practicum",
+        "Positive Psychology",
+        "Social Psychology"
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "id": "talk-wcc-2026",
+      "role": "Resource Person",
+      "title": "Decoding Research Relationship: An Experiential Workshop on Mediation and Moderation Analysis",
+      "venue": "Department of Psychology, Women Christian College, Chennai",
+      "date": "14 December 2026",
+      "year": 2026
+    },
+    {
+      "id": "talk-mop-writing-2026",
+      "role": "Resource Person",
+      "title": "Five Days Skill Training Program on Scientific Writing and Publication",
+      "venue": "MOP Vaishnav College for Women, Chennai",
+      "date": "November 2026",
+      "year": 2026
+    },
+    {
+      "id": "talk-qmc-2026",
+      "role": "Resource Person",
+      "title": "Fundamentals of Research Essentials, Scientific Writing and Publication",
+      "venue": "Department of Biochemistry, Queen Mary’s College, Chennai",
+      "date": "27 August 2026",
+      "year": 2026
+    },
+    {
+      "id": "talk-mop-spss-2026",
+      "role": "Resource Person",
+      "title": "Two Day Hands-on Workshop on Data Analysis using SPSS",
+      "venue": "MOP Vaishnav College for Women, Chennai",
+      "date": "August 2026",
+      "year": 2026
+    },
+    {
+      "id": "talk-inspa-2026",
+      "role": "Symposium Presenter",
+      "title": "Neurodivergence Children",
+      "venue": "16th INSPA International Conference, NKT National College for Women, Chennai",
+      "date": "5–7 August 2026",
+      "year": 2026
+    },
+    {
+      "id": "talk-uom-spss-2026",
+      "role": "Resource Person",
+      "title": "SPSS Essentials for Psychology & HR Research: A Practical Guide to Research Data Analysis",
+      "venue": "Department of Psychology, University of Madras",
+      "date": "13 February 2026",
+      "year": 2026
+    }
+  ],
+  "conferences": [
+    {
+      "id": "conf-1",
+      "year": 2026,
+      "date": "7 March 2026",
+      "kind": "Paper Presentation",
+      "level": "State",
+      "title": "Chatbot Usability and Social Connectedness among young adults",
+      "event": "State level Conference on Mental Health in the Era of AI",
+      "organizer": "Anna Adarsh College for Women, Chennai"
+    },
+    {
+      "id": "conf-2",
+      "year": 2026,
+      "date": "3 March 2026",
+      "kind": "Paper Presentation",
+      "level": "National",
+      "title": "Examining the role of Resilience and Locus of Control on Attitude towards Seeking Psychological Help",
+      "event": "National Conference on Building resilient communities: Integrating Psychology, Social work and English Literature Forums – Steps, Evoke and Mindsparx",
+      "organizer": "Hindustan College of Arts and Science, Chennai"
+    },
+    {
+      "id": "conf-3",
+      "year": 2026,
+      "date": "3 March 2026",
+      "kind": "Paper Presentation",
+      "level": "National",
+      "title": "Gender Differences in Social Media Addiction, Rumination and Negative Body Image among Young adults",
+      "event": "National Conference on Building resilient communities: Integrating Psychology, Social work and English Literature Forums – Steps, Evoke and Mindsparx",
+      "organizer": "Hindustan College of Arts and Science, Chennai"
+    },
+    {
+      "id": "conf-4",
+      "year": 2026,
+      "date": "26–27 February 2026",
+      "kind": "Paper Presentation",
+      "level": "International",
+      "title": "The Role of Psychological Capital and Subjective Well-Being in Shaping Career Commitment among School Teachers: A Moderation Analysis",
+      "event": "‘Insight’, International Conference on ‘Safe and Friendly Schools in the Asia Pacific Region’",
+      "organizer": "Kristu Jayanti University, Bengaluru & The Asia Pacific School Psychology Association"
+    },
+    {
+      "id": "conf-5",
+      "year": 2026,
+      "date": "3–4 February 2026",
+      "kind": "Paper Presentation",
+      "level": "International",
+      "title": "Examining the Influence of Family Cohesion and Perceived Parental Support on Psychological Well-Being of College Students",
+      "event": "International Conference on Mental Health and Holistic Wellness: Integrating Self, Family, and Society",
+      "organizer": "Women’s Christian College, Chennai"
+    },
+    {
+      "id": "conf-6",
+      "year": 2026,
+      "date": "3–4 February 2026",
+      "kind": "Paper Presentation",
+      "level": "International",
+      "title": "Examining the Influence of Family Communication on Emotional Resilience among College Students",
+      "event": "International Conference on Mental Health and Holistic Wellness: Integrating Self, Family, and Society",
+      "organizer": "Women’s Christian College, Chennai"
+    },
+    {
+      "id": "conf-7",
+      "year": 2026,
+      "date": "2–3 February 2026",
+      "kind": "Paper Presentation",
+      "level": "International",
+      "title": "Cognitive Fusion, Experiential Avoidance and Death Anxiety among Older Adults: A Sequential Explanatory Mixed Method Study",
+      "event": "3rd International Conference on “Aging and Cognition: A Lifespan Approach towards Adaptation & Neuroplasticity”",
+      "organizer": "NIMHANS in association with Jain University, Bengaluru"
+    },
+    {
+      "id": "conf-8",
+      "year": 2025,
+      "date": "12–13 February 2025",
+      "kind": "Paper Presentation",
+      "level": "International",
+      "title": "Influence of Personality, Civic Attitude and Values on Voting Behavior of Young Adults",
+      "event": "International Conference for Innovations for Sustainable Well-being: Empowering Today’s Youth",
+      "organizer": "Madras School of Social Work & B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai"
+    },
+    {
+      "id": "conf-9",
+      "year": 2024,
+      "date": "28 Feb – 3 Mar 2024",
+      "kind": "Paper Presentation",
+      "level": "International",
+      "title": "Cognitive Distortions and their Mediating Role on Loneliness among University students: A Mixed Research Study",
+      "event": "8th Asian CBT Congress and 1st Asian Trauma Conclave",
+      "organizer": "AIIMS, New Delhi"
+    },
+    {
+      "id": "conf-10",
+      "year": 2024,
+      "date": "28 Feb – 3 Mar 2024",
+      "kind": "Co-Presentation",
+      "level": "International",
+      "title": "An Exploration of Automatic Thoughts and Emotional Regulation among Government Boarding Students",
+      "event": "8th Asian CBT Congress and 1st Asian Trauma Conclave",
+      "organizer": "AIIMS, New Delhi"
+    },
+    {
+      "id": "conf-11",
+      "year": 2023,
+      "date": "15–17 February 2023",
+      "kind": "Paper Presentation",
+      "level": "International",
+      "title": "Instagram’s impact on views of Happiness and Mental Well-being among college students: A Thematic Analysis",
+      "event": "27th International and 58th National Conference of the Indian Academy of Applied Psychology",
+      "organizer": "University of Delhi at Vigyan Bhawan, New Delhi"
+    },
+    {
+      "id": "conf-12",
+      "year": 2023,
+      "date": "10–12 August 2023",
+      "kind": "Participation",
+      "level": "National",
+      "title": "1st National Annual Conference of Clinical Psychology Society of India (CPSI)",
+      "event": "1st National Annual Conference of CPSI",
+      "organizer": "NIMHANS, Bangalore"
+    },
+    {
+      "id": "conf-13",
+      "year": 2023,
+      "date": "31 Mar – 1 Apr 2023",
+      "kind": "Participation",
+      "level": "International",
+      "title": "International Conference on Applied Forensic Psychology in Crime and Delinquency",
+      "event": "International Conference on Applied Forensic Psychology in Crime and Delinquency",
+      "organizer": "University of Madras, Chennai"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "interests": [
+    {
+      "id": "psychometrics",
+      "index": "01",
+      "title": "Psychometrics",
+      "summary": "Latent variable modelling, structural equation modelling, reliability estimation, and invariance testing for culturally robust psychological measurement.",
+      "methods": ["Structural Equation Modelling", "Reliability & Validity", "Factor Analysis"],
+      "tools": ["SPSS", "AMOS", "Jamovi", "JASP", "R Studio"]
+    },
+    {
+      "id": "tool-construction",
+      "index": "02",
+      "title": "Tool Construction",
+      "summary": "Designing, adapting, and validating psychological scales from item generation and cognitive interviewing through empirical psychometric calibration.",
+      "methods": ["Scale Development", "Validation Studies", "Item Analysis"],
+      "tools": ["G*Power", "R Studio", "SPSS", "AMOS"]
+    },
+    {
+      "id": "cognitive-psychology",
+      "index": "03",
+      "title": "Cognitive Psychology",
+      "summary": "Investigating mind-wandering, cognitive distortions, automatic thoughts, emotional regulation, and attention-based clinical interventions such as CBT and MBSR.",
+      "methods": ["Experimental Paradigms", "CBT Trials", "Mixed Methods"],
+      "tools": ["PsychoPy", "Atlas.ti", "RQDA"]
+    },
+    {
+      "id": "computational-psychology",
+      "index": "04",
+      "title": "Computational Psychology",
+      "summary": "Applying data-driven bibliometrics, science mapping, quantitative synthesis, and computational workflows to understand emerging psychological phenomena and AI-mediated interaction.",
+      "methods": ["Bibliometric Analysis", "Systematic Review", "Meta-Analysis"],
+      "tools": ["VOSviewer", "Biblioshiny", "R Studio", "Zotero"]
+    },
+    {
+      "id": "neuropsychology",
+      "index": "05",
+      "title": "Neuro Psychology",
+      "summary": "Examining brain–behavior relationships across the lifespan, neurodivergence, aging and neuroplasticity, and cognitive adaptation.",
+      "methods": ["Lifespan Inquiry", "Clinical Assessment", "Narrative Synthesis"],
+      "tools": ["PsychoPy", "Psychological Assessments"]
+    },
+    {
+      "id": "existential-psychology",
+      "index": "06",
+      "title": "Existential Psychology",
+      "summary": "Exploring lived human experience — loneliness, death anxiety, meaning, social connectedness, and resilience — using qualitative and sequential mixed-method designs.",
+      "methods": ["Thematic Analysis", "Sequential Explanatory Design", "Interviews"],
+      "tools": ["Atlas.ti", "QDA Miner Lite", "RQDA"]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Statistical & Analytical",
+      "items": ["SPSS", "AMOS", "G*Power", "Jamovi", "JASP", "R Studio", "VOSviewer", "Biblioshiny", "PsychoPy", "Atlas.ti", "RQDA", "QDA Miner Lite", "Zotero", "Mendeley"]
+    },
+    {
+      "category": "Research Methodology",
+      "items": ["Hypothesis Testing", "Scale Development & Validation", "Mixed Method Research", "Clinical Trial Research", "Individual & Group Interviews", "Thematic Analysis", "Systematic Review", "Meta-Analysis", "Structural Equation Modelling", "Bibliometric Analysis"]
+    },
+    {
+      "category": "Clinical & Counselling",
+      "items": ["Active Listening", "Observation", "Questioning", "Critical Thinking", "Goal Setting", "Empathy", "CBT (Beck Institute Trained)", "REBT"]
+    },
+    {
+      "category": "Design & Technical",
+      "items": ["Canva", "Photoshop", "CorelDRAW", "Notion", "Web Designing (WordPress)", "MS Word", "MS Excel", "MS PowerPoint", "MS Teams", "Typewriting (Distinction)"]
+    }
+  ]
+}

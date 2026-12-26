@@ -1,0 +1,99 @@
+{
+  "projects": [
+    {
+      "id": "tncmrg",
+      "featured": true,
+      "category": "Funded Research",
+      "status": "Active · 2026 – Present",
+      "title": "TNCMRG Research Project",
+      "subtitle": "CMRG-Funded Empirical Initiative · University of Madras",
+      "institution": "Department of Psychology, University of Madras",
+      "role": "Project Assistant (Full Time)",
+      "period": "April 2026 – Present",
+      "summary": "Full-time research appointment supporting the Tamil Nadu Chief Minister's Research Grant (CMRG) funded project at the Department of Psychology, University of Madras.",
+      "details": [
+        "Contributing across the full research lifecycle of the CMRG-funded investigation within the Department of Psychology.",
+        "Assisting with research design, field data collection, structured data management, statistical analysis, and research documentation.",
+        "Supporting systematic literature reviews, manuscript preparation, and academic dissemination of research findings."
+      ],
+      "methods": ["Research Design", "Data Management", "Statistical Analysis", "Literature Review", "Manuscript Preparation"],
+      "tools": ["SPSS", "R Studio", "Zotero", "Mendeley"]
+    },
+    {
+      "id": "psynexus",
+      "featured": true,
+      "category": "Practice & Research Hub",
+      "status": "Active · 2024 – Present",
+      "title": "Psy Nexus",
+      "subtitle": "Psychology Research, Therapy & Academic Training Initiative",
+      "institution": "Independent Practice · Chennai",
+      "role": "Psychologist & Founder Director",
+      "period": "July 2024 – Present",
+      "summary": "Founded and directs Psy Nexus to bridge empirical psychological research, individual and group psychotherapy, and hands-on methodological training for students and professionals.",
+      "details": [
+        "Conducts applied research projects across mental health, cognitive psychology, and social well-being.",
+        "Provides individual and group therapy sessions grounded in evidence-based frameworks including CBT and REBT.",
+        "Organizes and facilitates workshops and seminars for college students and professionals across partner institutions."
+      ],
+      "methods": ["Individual & Group Therapy", "Applied Research", "Workshop Facilitation", "CBT & REBT"],
+      "tools": ["Psychological Assessments", "SPSS", "Notion"],
+      "link": { "label": "Visit psynexus.com", "url": "https://www.psynexus.com" }
+    },
+    {
+      "id": "cbt-asd-synthesis",
+      "featured": false,
+      "category": "Systematic Review",
+      "status": "Published · 2026",
+      "title": "CBT & Emotional Regulation in Autism Spectrum Disorder",
+      "subtitle": "Systematic Review & Narrative Synthesis of Randomized Controlled Trials",
+      "institution": "University of Madras",
+      "role": "First Author",
+      "period": "Published 2026",
+      "summary": "Synthesizes randomized controlled trial evidence on the effectiveness of Cognitive Behaviour Therapy for emotional regulation among individuals with Autism Spectrum Disorder.",
+      "details": [
+        "Evaluated randomized controlled trials (RCTs) examining CBT interventions targeting emotional regulation in ASD populations.",
+        "Published in the International Journal of Developmental Disabilities (Taylor & Francis)."
+      ],
+      "methods": ["Systematic Review", "Narrative Synthesis", "RCT Appraisal"],
+      "tools": ["Zotero", "Mendeley"],
+      "link": { "label": "View DOI", "url": "https://doi.org/10.1080/20473869.2026.2650546" }
+    },
+    {
+      "id": "stigma-bibliometrics",
+      "featured": false,
+      "category": "Computational & Bibliometric",
+      "status": "Published · 2025",
+      "title": "Global Mental Health Stigma Research Landscape",
+      "subtitle": "Data-Driven Bibliometric Insights & Science Mapping",
+      "institution": "University of Madras",
+      "role": "First Author",
+      "period": "Published 2025",
+      "summary": "A data-driven bibliometric review mapping global scientific output, thematic structures, and research trajectories in mental health stigma scholarship.",
+      "details": [
+        "Conducted large-scale science mapping and bibliographic analysis of global research on mental health stigma.",
+        "Published in Mental Health and Social Inclusion (Emerald Publishing), pp. 1–13."
+      ],
+      "methods": ["Bibliometric Analysis", "Science Mapping", "Data-Driven Review"],
+      "tools": ["VOSviewer", "Biblioshiny", "R Studio"],
+      "link": { "label": "View DOI", "url": "https://doi.org/10.1108/MHSI-07-2025-0197" }
+    },
+    {
+      "id": "aging-death-anxiety",
+      "featured": false,
+      "category": "Mixed Methods",
+      "status": "Presented · Feb 2026",
+      "title": "Cognitive Fusion, Experiential Avoidance & Death Anxiety",
+      "subtitle": "Sequential Explanatory Mixed Method Study among Older Adults",
+      "institution": "NIMHANS & Jain University, Bengaluru (Conference Presentation)",
+      "role": "Presenter",
+      "period": "February 2026",
+      "summary": "Examines how cognitive fusion and experiential avoidance shape death anxiety in older adults through a sequential explanatory mixed-method inquiry.",
+      "details": [
+        "Presented at the 3rd International Conference on 'Aging and Cognition: A Lifespan Approach towards Adaptation & Neuroplasticity' held on 2–3 February 2026.",
+        "Organized by NIMHANS in association with Jain University, Bengaluru."
+      ],
+      "methods": ["Sequential Explanatory Design", "Quantitative Modelling", "Qualitative Inquiry"],
+      "tools": ["SPSS", "Atlas.ti"]
+    }
+  ]
+}

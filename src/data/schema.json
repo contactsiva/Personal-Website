@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Siva B. Academic Portfolio Content Manifest",
+  "description": "Schema registry describing all structured JSON content collections so a future visual admin dashboard can generate forms, validate edits, upload media, and preview/publish changes via Git or API.",
+  "version": "1.0.0",
+  "collections": [
+    {
+      "id": "profile",
+      "file": "src/data/profile.json",
+      "label": "Profile & Site Settings",
+      "singleton": true,
+      "editableFields": ["site", "identity", "contact", "profile", "portrait", "reference", "sections"]
+    },
+    {
+      "id": "journey",
+      "file": "src/data/journey.json",
+      "label": "Academic Journey",
+      "lists": ["education", "experience"],
+      "supportsReorder": true
+    },
+    {
+      "id": "research",
+      "file": "src/data/research.json",
+      "label": "Research Interests & Skills",
+      "lists": ["interests", "skills"]
+    },
+    {
+      "id": "projects",
+      "file": "src/data/projects.json",
+      "label": "Research Projects",
+      "lists": ["projects"],
+      "featuredFlag": "featured"
+    },
+    {
+      "id": "publications",
+      "file": "src/data/publications.json",
+      "label": "Publications Archive",
+      "isArray": true,
+      "required": ["id", "year", "authors", "title", "journal", "type", "citation"]
+    },
+    {
+      "id": "teaching",
+      "file": "src/data/teaching.json",
+      "label": "Teaching, Talks & Conferences",
+      "lists": ["teaching", "talks", "conferences"]
+    },
+    {
+      "id": "achievements",
+      "file": "src/data/achievements.json",
+      "label": "Awards, Reviewing & Credentials",
+      "lists": ["awards", "reviewing", "memberships", "courses", "certifications"]
+    }
+  ],
+  "mediaDirectory": "public/images",
+  "cvDirectory": "public/cv"
+}

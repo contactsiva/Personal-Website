@@ -1,0 +1,82 @@
+---
+import { getProfile } from '@/lib/content';
+
+const { profile, identity, portrait } = getProfile();
+---
+
+<section class="section" id="profile" aria-labelledby="profile-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">{profile.sectionEyebrow}</span>
+      <h2 class="section-title" id="profile-heading">
+        Bridging quantitative measurement, <em>clinical science,</em> and human meaning.
+      </h2>
+    </div>
+
+    <div class="profile-grid">
+      <div class="reveal">
+        <p class="profile-lead">{profile.lead}</p>
+        <div class="profile-body">
+          {profile.paragraphs.map((text) => (
+            <p>{text}</p>
+          ))}
+        </div>
+
+        <blockquote class="profile-philosophy">
+          <span class="profile-philosophy__label">{profile.philosophy.label}</span>
+          <p class="profile-philosophy__quote">&ldquo;{profile.philosophy.quote}&rdquo;</p>
+        </blockquote>
+      </div>
+
+      <aside class="identity-card reveal" aria-label="Academic identity summary">
+        <div class="identity-card__visual">
+          {portrait.enabled && portrait.src ? (
+            <img
+              src={portrait.src}
+              alt={portrait.alt}
+              style="width:100%;height:100%;object-fit:cover;"
+              loading="lazy"
+            />
+          ) : (
+            <>
+              <div class="identity-card__rings" aria-hidden="true"></div>
+              <span class="identity-card__monogram" aria-hidden="true">{identity.monogram}</span>
+            </>
+          )}
+        </div>
+
+        <div class="identity-card__caption">
+          <div class="identity-card__row">
+            <span class="identity-card__key">Scholar</span>
+            <span class="identity-card__val">{identity.name}</span>
+          </div>
+          <div class="identity-card__row">
+            <span class="identity-card__key">Doctoral</span>
+            <span class="identity-card__val">Ph.D. Psychology (Pursuing)</span>
+          </div>
+          <div class="identity-card__row">
+            <span class="identity-card__key">Institution</span>
+            <span class="identity-card__val">University of Madras</span>
+          </div>
+          <div class="identity-card__row">
+            <span class="identity-card__key">Research Role</span>
+            <span class="identity-card__val">TNCMRG Project Assistant</span>
+          </div>
+          <div class="identity-card__row">
+            <span class="identity-card__key">Practice</span>
+            <span class="identity-card__val">Founder Director, Psy Nexus</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="metrics-strip reveal" role="list" aria-label="Key academic highlights">
+      {profile.metrics.map((metric) => (
+        <div class="metric-cell" role="listitem">
+          <span class="metric-cell__value">{metric.value}</span>
+          <span class="metric-cell__label">{metric.label}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

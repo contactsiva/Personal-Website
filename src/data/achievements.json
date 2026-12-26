@@ -1,0 +1,165 @@
+{
+  "awards": [
+    {
+      "id": "award-net",
+      "category": "National Eligibility",
+      "badge": "3× Qualified",
+      "title": "UGC-NET — Qualified for Assistant Professor",
+      "issuer": "University Grants Commission (UGC)",
+      "dates": ["December 2025", "June 2025", "December 2024"],
+      "summary": "Cleared the National Eligibility Test three times consecutively — NET 2024 (Dec), NET 2025 (June), and NET 2025 (Dec) — qualifying for the post of Assistant Professor."
+    },
+    {
+      "id": "award-gate",
+      "category": "National Aptitude",
+      "badge": "2× Cleared",
+      "title": "GATE — Graduate Aptitude Test in Engineering",
+      "issuer": "Indian Institutes of Technology (IITs)",
+      "dates": ["2025", "2024"],
+      "summary": "Cleared GATE 2024 and GATE 2025 conducted by the IITs, demonstrating sustained national-level competency in psychology and research aptitude."
+    },
+    {
+      "id": "award-best-paper-2026",
+      "category": "Research Award",
+      "badge": "Best Paper",
+      "title": "Best Research Paper Award",
+      "issuer": "Department of Psychology, Kristu Jayanti University, Bengaluru & The Asia Pacific School Psychology Association",
+      "dates": ["February 2026"],
+      "summary": "Received the Best Research Paper Award for the paper presented at the International Conference organised by Kristu Jayanti University, Bengaluru in collaboration with The Asia Pacific School Psychology Association."
+    },
+    {
+      "id": "award-best-paper-2025",
+      "category": "Research Award",
+      "badge": "Best Paper",
+      "title": "Best Research Paper Award",
+      "issuer": "Madras School of Social Work & B.S. Abdur Rahman Crescent Institute of Science and Technology",
+      "dates": ["February 2025"],
+      "summary": "Received the Best Research Paper Award for the paper presented at the International Conference organized by Madras School of Social Work and B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai."
+    }
+  ],
+  "reviewing": [
+    {
+      "id": "rev-mfr",
+      "journal": "Marriage and Family Review",
+      "publisher": "Taylor & Francis",
+      "indexing": "Scopus Indexed · Q1",
+      "role": "Reviewer and Co-Editor"
+    },
+    {
+      "id": "rev-jmh",
+      "journal": "Journal of Mental Health",
+      "publisher": "Taylor & Francis",
+      "indexing": "Scopus Indexed · Q1",
+      "role": "Ad Hoc Reviewer"
+    },
+    {
+      "id": "rev-cp",
+      "journal": "Current Psychology",
+      "publisher": "Springer Nature",
+      "indexing": "Scopus Indexed · Q1",
+      "role": "Ad Hoc Reviewer"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "mem-naop",
+      "acronym": "NAOP",
+      "name": "National Academy of Psychology",
+      "status": "Full Member"
+    },
+    {
+      "id": "mem-iaap",
+      "acronym": "IAAP",
+      "name": "Indian Academy of Applied Psychology",
+      "status": "Life Member"
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-beck",
+      "title": "Intensive CBT Training — Beck Institute",
+      "issuer": "Beck Institute for Cognitive Behavior Therapy, USA · Hosted by IACBT, New Delhi",
+      "date": "March 7–10, 2026",
+      "summary": "Comprising Basics of CBT: Essentials I and CBT in Practice: Essentials II (18-hour) and Four-Day In-Person Training. Instructed by Allen R. Miller (Executive Director) and certified under the leadership of Judith S. Beck (President and Daughter of Aaron Beck)."
+    },
+    {
+      "id": "course-rebt",
+      "title": "Trained in Rational Emotive Behavior Therapy (REBT)",
+      "issuer": "Dr. Debbie Joffee Ellis",
+      "date": "Completed",
+      "summary": "Specialized clinical training in REBT principles and practice delivered by Dr. Debbie Joffee Ellis."
+    },
+    {
+      "id": "course-typewriting",
+      "title": "Typewriting Course – English (Junior Grade)",
+      "issuer": "Department of Technical Examinations, Government of Tamil Nadu",
+      "date": "First Class with Distinction",
+      "summary": "Passed in First Class with Distinction at the Junior Grade Type Writing Examination."
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "type": "Orientation Program",
+      "title": "Ethics and Code of Conduct in Counselling",
+      "issuer": "Counsellors Council of India",
+      "date": "15 March 2026"
+    },
+    {
+      "id": "cert-2",
+      "type": "E-Training",
+      "title": "Mental Health, Recovery and Community Inclusion (WHO QualityRights)",
+      "issuer": "World Health Organization (WHO)",
+      "date": "14 March 2026"
+    },
+    {
+      "id": "cert-3",
+      "type": "National Symposium",
+      "title": "Suicide Prevention: Changing the Narratives",
+      "issuer": "Clinical Psychology Society of India (CPSI) & Shri Shankarlal Sundaribai Shasun Jain College for Women, Chennai",
+      "date": "26 September 2024"
+    },
+    {
+      "id": "cert-4",
+      "type": "Online Workshop",
+      "title": "Solution Focused Brief Therapy",
+      "issuer": "Department of Counselling Psychology, University of Madras, Chennai",
+      "date": "7 July 2024"
+    },
+    {
+      "id": "cert-5",
+      "type": "Workshop",
+      "title": "Workplace Coaching",
+      "issuer": "Department of Counselling Psychology, University of Madras, Chennai",
+      "date": "9 May 2023"
+    },
+    {
+      "id": "cert-6",
+      "type": "Workshop",
+      "title": "Narrative Therapy",
+      "issuer": "Department of Counselling Psychology, University of Madras, Chennai",
+      "date": "26 April 2023"
+    },
+    {
+      "id": "cert-7",
+      "type": "National Symposium",
+      "title": "Brain and Behavior",
+      "issuer": "Department of Counselling Psychology, University of Madras & M.O.P. Vaishnav College for Women, Chennai",
+      "date": "27 March 2023"
+    },
+    {
+      "id": "cert-8",
+      "type": "National Symposium",
+      "title": "Women & Mental Health",
+      "issuer": "CPSI, Tamil Nadu Association of Clinical Psychologists (TNACP) & Government Institute of Mental Health, Chennai",
+      "date": "26 March 2023"
+    },
+    {
+      "id": "cert-9",
+      "type": "Workshop",
+      "title": "Cognitive Behavioral Therapy: Formulation and Intervention — An Orientation",
+      "issuer": "Department of Counselling Psychology, University of Madras, Chennai",
+      "date": "4–5 November 2022"
+    }
+  ]
+}

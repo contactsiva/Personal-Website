@@ -1,0 +1,257 @@
+---
+import { getProfile } from '@/lib/content';
+
+const profile = getProfile();
+const orcidProfile = profile.contact.profiles.find((p) => p.id === 'orcid');
+---
+
+<section class="hero" id="top" aria-label="Introduction">
+  <canvas class="hero__canvas" id="hero-constellation" aria-hidden="true"></canvas>
+  <div class="hero__grid-lines" aria-hidden="true"></div>
+  <div class="hero__aura hero__aura--cyan" aria-hidden="true"></div>
+  <div class="hero__aura hero__aura--azure" aria-hidden="true"></div>
+
+  <div class="container hero__content">
+    <div class="hero__status hero-anim">
+      <span class="hero__status-dot" aria-hidden="true"></span>
+      <span>{profile.identity.affiliation}</span>
+    </div>
+
+    <h1 class="hero__title hero-anim">
+      {profile.identity.name}
+      <span class="hero__title-sub">Psychological Science &amp; Inquiry.</span>
+    </h1>
+
+    <div class="hero__role-rotator hero-anim" aria-live="polite">
+      <span>Currently</span>
+      <span aria-hidden="true" style="color:var(--border-medium);">/</span>
+      <span
+        class="hero__role-active"
+        id="hero-role-active"
+        data-roles={JSON.stringify(profile.identity.heroLabels)}
+      >
+        {profile.identity.heroLabels[0]}
+      </span>
+    </div>
+
+    <p class="hero__tagline hero-anim">
+      {profile.identity.tagline}
+    </p>
+
+    <div class="hero__cta-row hero-anim">
+      <a
+        href={profile.site.cvPath}
+        download={profile.site.cvFileName}
+        class="btn btn--primary"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+        Download Academic CV
+      </a>
+      <a href="#projects" class="btn btn--ghost">
+        Explore Research
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="5" y1="12" x2="19" y2="12" />
+          <polyline points="12 5 19 12 12 19" />
+        </svg>
+      </a>
+      <a href="#publications" class="btn btn--ghost">
+        Publications
+      </a>
+    </div>
+  </div>
+
+  <div class="container hero__footer hero-anim">
+    <ul class="hero__meta-strip">
+      <li class="hero__meta-item">
+        <span class="hero__meta-label">Location</span>
+        <span class="hero__meta-value">{profile.identity.location}</span>
+      </li>
+      <li class="hero__meta-item">
+        <span class="hero__meta-label">Initiative</span>
+        <span class="hero__meta-value">
+          <a href="https://www.psynexus.com" target="_blank" rel="noopener noreferrer">Psy Nexus</a>
+        </span>
+      </li>
+      {orcidProfile && (
+        <li class="hero__meta-item">
+          <span class="hero__meta-label">ORCID</span>
+          <span class="hero__meta-value" style="font-family:var(--font-mono);font-size:0.8rem;">
+            <a href={orcidProfile.url} target="_blank" rel="noopener noreferrer">
+              {orcidProfile.handle}
+            </a>
+          </span>
+        </li>
+      )}
+    </ul>
+
+    <a href="#profile" class="hero__scroll-cue" aria-label="Scroll to profile section">
+      <span class="hero__scroll-line" aria-hidden="true"></span>
+      <span>Scroll to Explore</span>
+    </a>
+  </div>
+</section>
+
+<script>
+  import gsap from 'gsap';
+
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // GSAP Hero Entrance
+  if (!prefersReduced) {
+    gsap.from('.hero-anim', {
+      y: 26,
+      opacity: 0,
+      duration: 0.95,
+      ease: 'power3.out',
+      stagger: 0.1,
+      clearProps: 'transform,opacity',
+    });
+  }
+
+  // Animated Role Cycler
+  const roleEl = document.getElementById('hero-role-active');
+  if (roleEl) {
+    try {
+      const roles: string[] = JSON.parse(roleEl.dataset.roles || '[]');
+      if (roles.length > 1) {
+        let index = 0;
+        window.setInterval(() => {
+          roleEl.classList.add('is-swapping');
+          window.setTimeout(() => {
+            index = (index + 1) % roles.length;
+            roleEl.textContent = roles[index];
+            roleEl.classList.remove('is-swapping');
+          }, 340);
+        }, 3200);
+      }
+    } catch {
+      // Ignore malformed data attribute
+    }
+  }
+
+  // Subtle Interactive Psychometric Constellation Canvas
+  const canvas = document.getElementById('hero-constellation') as HTMLCanvasElement | null;
+  if (canvas && !prefersReduced) {
+    const ctx = canvas.getContext('2d');
+    if (ctx) {
+      let width = 0;
+      let height = 0;
+      let rafId = 0;
+      let isVisible = true;
+      const mouse = { x: -9999, y: -9999 };
+
+      interface Node {
+        x: number;
+        y: number;
+        vx: number;
+        vy: number;
+        r: number;
+        alpha: number;
+      }
+
+      let nodes: Node[] = [];
+
+      function resize() {
+        if (!canvas) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = canvas.clientWidth;
+        height = canvas.clientHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        ctx!.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const count = Math.min(Math.max(Math.floor((width * height) / 24000), 24), 56);
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.24,
+          vy: (Math.random() - 0.5) * 0.24,
+          r: Math.random() * 1.4 + 0.8,
+          alpha: Math.random() * 0.45 + 0.2,
+        }));
+      }
+
+      function draw() {
+        if (!isVisible || !ctx) return;
+        ctx.clearRect(0, 0, width, height);
+
+        const maxDist = 148;
+        for (let i = 0; i < nodes.length; i++) {
+          const n = nodes[i];
+          n.x += n.vx;
+          n.y += n.vy;
+
+          if (n.x < 0 || n.x > width) n.vx *= -1;
+          if (n.y < 0 || n.y > height) n.vy *= -1;
+
+          // Gentle cursor proximity pull
+          const mdx = mouse.x - n.x;
+          const mdy = mouse.y - n.y;
+          const mDist = Math.hypot(mdx, mdy);
+          if (mDist < 190 && mDist > 1) {
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(94, 212, 245, ${(1 - mDist / 190) * 0.22})`;
+            ctx.lineWidth = 0.7;
+            ctx.moveTo(n.x, n.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.stroke();
+          }
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const m = nodes[j];
+            const dist = Math.hypot(n.x - m.x, n.y - m.y);
+            if (dist < maxDist) {
+              const opacity = (1 - dist / maxDist) * 0.14;
+              ctx.beginPath();
+              ctx.strokeStyle = `rgba(155, 215, 240, ${opacity})`;
+              ctx.lineWidth = 0.65;
+              ctx.moveTo(n.x, n.y);
+              ctx.lineTo(m.x, m.y);
+              ctx.stroke();
+            }
+          }
+
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(94, 212, 245, ${n.alpha})`;
+          ctx.fill();
+        }
+
+        rafId = requestAnimationFrame(draw);
+      }
+
+      const heroEl = canvas.closest('.hero');
+      heroEl?.addEventListener('pointermove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        mouse.x = (e as PointerEvent).clientX - rect.left;
+        mouse.y = (e as PointerEvent).clientY - rect.top;
+      });
+      heroEl?.addEventListener('pointerleave', () => {
+        mouse.x = -9999;
+        mouse.y = -9999;
+      });
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          isVisible = entries[0]?.isIntersecting ?? false;
+          if (isVisible) {
+            cancelAnimationFrame(rafId);
+            rafId = requestAnimationFrame(draw);
+          } else {
+            cancelAnimationFrame(rafId);
+          }
+        },
+        { threshold: 0.02 }
+      );
+      observer.observe(canvas);
+
+      window.addEventListener('resize', resize, { passive: true });
+      resize();
+      rafId = requestAnimationFrame(draw);
+    }
+  }
+</script>

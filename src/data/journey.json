@@ -1,0 +1,127 @@
+{
+  "education": [
+    {
+      "id": "edu-phd",
+      "kind": "education",
+      "period": "2026 – Present",
+      "sortYear": 2026.2,
+      "title": "Ph.D. in Psychology",
+      "status": "Pursuing",
+      "organization": "Department of Psychology, University of Madras",
+      "location": "Chennai, India",
+      "summary": "Doctoral research scholar specializing in quantitative methodology, psychometrics, cognitive processes, and mental health interventions.",
+      "highlights": [
+        "Department of Psychology, University of Madras",
+        "Concurrent role as full-time TNCMRG Project Assistant"
+      ]
+    },
+    {
+      "id": "edu-msc",
+      "kind": "education",
+      "period": "2022 – 2024",
+      "sortYear": 2022,
+      "title": "M.Sc. in Counselling Psychology",
+      "status": "First Class",
+      "organization": "Department of Counselling Psychology, University of Madras",
+      "location": "Chennai, India",
+      "summary": "Postgraduate clinical and research training in counselling psychology, psychological assessments, formulation, and empirical inquiry.",
+      "highlights": [
+        "Graduated with First Class",
+        "Completed workshops in CBT, Narrative Therapy, SFBT, and Workplace Coaching"
+      ]
+    },
+    {
+      "id": "edu-bsc",
+      "kind": "education",
+      "period": "2019 – 2022",
+      "sortYear": 2019,
+      "title": "B.Sc. in Psychology",
+      "status": "First Class",
+      "organization": "Department of Psychology, Presidency College",
+      "location": "Chennai, India",
+      "summary": "Foundational undergraduate scholarship in experimental, social, developmental, and cognitive psychology.",
+      "highlights": [
+        "Graduated with First Class",
+        "Presidency College, Chennai"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-tncmrg",
+      "kind": "experience",
+      "period": "April 2026 – Present",
+      "sortYear": 2026.4,
+      "title": "Project Assistant (Full Time)",
+      "status": "Current",
+      "organization": "TNCMRG, Department of Psychology, University of Madras",
+      "location": "Chennai, India",
+      "summary": "Full-time research appointment on a CMRG-funded project at the University of Madras.",
+      "highlights": [
+        "Contributing to research activities related to the CMRG-funded project.",
+        "Assisting with research design, data collection, data management, statistical analysis, and documentation.",
+        "Supporting literature review, manuscript preparation, and dissemination of research findings."
+      ]
+    },
+    {
+      "id": "exp-psynexus",
+      "kind": "experience",
+      "period": "July 2024 – Present",
+      "sortYear": 2024.7,
+      "title": "Psychologist & Founder Director",
+      "status": "Current",
+      "organization": "Psy Nexus",
+      "location": "Chennai, India",
+      "summary": "Leading an independent psychological research, clinical practice, and academic training initiative.",
+      "highlights": [
+        "Conducting research projects in the field of psychology while providing individual and group therapy sessions to clients.",
+        "Organizing and facilitating workshops and seminars for college students and professionals in various organizations."
+      ]
+    },
+    {
+      "id": "exp-guest-ft",
+      "kind": "experience",
+      "period": "July 2025 – March 2026",
+      "sortYear": 2025.7,
+      "title": "Guest Lecturer (Full Time)",
+      "status": "Completed",
+      "organization": "Department of Counselling Psychology, University of Madras",
+      "location": "Chennai, India",
+      "summary": "Postgraduate instruction, thesis supervision, and academic mentorship within the Department of Counselling Psychology.",
+      "highlights": [
+        "Delivering lectures and facilitating learning for postgraduate students, guiding and supervising research projects from proposal development to thesis completion.",
+        "Providing academic mentorship to support students' professional and personal growth and departmental initiatives aimed at enhancing teaching and research quality."
+      ],
+      "subjects": [
+        "Quantitative and Qualitative methods in Research",
+        "Psychological Assessments",
+        "Seminar and Publications",
+        "Workplace Counselling",
+        "Advance Statistics for Social Sciences",
+        "Psychometrics"
+      ]
+    },
+    {
+      "id": "exp-guest-ide",
+      "kind": "experience",
+      "period": "March 2025 – March 2026",
+      "sortYear": 2025.3,
+      "title": "Guest Lecturer (Part Time)",
+      "status": "Completed",
+      "organization": "Institute of Distance Education, University of Madras",
+      "location": "Chennai, India",
+      "summary": "Hybrid undergraduate and postgraduate teaching via online and offline delivery through Microsoft Teams.",
+      "highlights": [
+        "Conducting online and offline classes for undergraduate and postgraduate students through Microsoft Teams.",
+        "Providing academic support and clarification of concepts, ensuring consistent communication for meaningful distance learning."
+      ],
+      "subjects": [
+        "Research Methodology",
+        "Psychological Assessments",
+        "Supervised Clinical Practicum",
+        "Positive Psychology",
+        "Social Psychology"
+      ]
+    }
+  ]
+}
