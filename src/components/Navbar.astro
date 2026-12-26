@@ -1,7 +1,8 @@
 ---
-import { getProfile, getVisibleSections } from '@/lib/content';
+import { getProfile, getVisibleSections, withBase } from '@/lib/content';
 
 const profile = getProfile();
+const cvHref = withBase(profile.site.cvPath);
 const sections = getVisibleSections();
 const navItems = sections.filter((s) => s.id !== 'contact');
 ---
@@ -29,7 +30,7 @@ const navItems = sections.filter((s) => s.id !== 'contact');
 
   <div class="site-nav__actions">
     <a
-      href={profile.site.cvPath}
+      href={cvHref}
       download={profile.site.cvFileName}
       class="nav-cv-btn"
       aria-label="Download CV as PDF"
@@ -75,7 +76,7 @@ const navItems = sections.filter((s) => s.id !== 'contact');
     ))}
   </ul>
   <a
-    href={profile.site.cvPath}
+    href={cvHref}
     download={profile.site.cvFileName}
     class="btn btn--primary"
     style="width:fit-content;"

@@ -1,7 +1,8 @@
 ---
-import { getProfile } from '@/lib/content';
+import { getProfile, withBase } from '@/lib/content';
 
 const { contact, identity, reference, site } = getProfile();
+const cvHref = withBase(site.cvPath);
 ---
 
 <section class="section" id="contact" aria-labelledby="contact-heading">
@@ -46,7 +47,7 @@ const { contact, identity, reference, site } = getProfile();
           <span class="badge-mono">Call</span>
         </a>
 
-        <a href={site.cvPath} download={site.cvFileName} class="contact-row">
+        <a href={cvHref} download={site.cvFileName} class="contact-row">
           <div>
             <span class="contact-row__label">Curriculum Vitae</span>
             <span class="contact-row__value">Download Academic CV (PDF)</span>

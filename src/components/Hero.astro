@@ -1,7 +1,8 @@
 ---
-import { getProfile } from '@/lib/content';
+import { getProfile, withBase } from '@/lib/content';
 
 const profile = getProfile();
+const cvHref = withBase(profile.site.cvPath);
 const orcidProfile = profile.contact.profiles.find((p) => p.id === 'orcid');
 ---
 
@@ -40,7 +41,7 @@ const orcidProfile = profile.contact.profiles.find((p) => p.id === 'orcid');
 
     <div class="hero__cta-row hero-anim">
       <a
-        href={profile.site.cvPath}
+        href={cvHref}
         download={profile.site.cvFileName}
         class="btn btn--primary"
       >

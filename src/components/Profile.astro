@@ -1,5 +1,5 @@
 ---
-import { getProfile } from '@/lib/content';
+import { getProfile, withBase } from '@/lib/content';
 
 const { profile, identity, portrait } = getProfile();
 ---
@@ -32,7 +32,7 @@ const { profile, identity, portrait } = getProfile();
         <div class="identity-card__visual">
           {portrait.enabled && portrait.src ? (
             <img
-              src={portrait.src}
+              src={withBase(portrait.src)}
               alt={portrait.alt}
               style="width:100%;height:100%;object-fit:cover;"
               loading="lazy"

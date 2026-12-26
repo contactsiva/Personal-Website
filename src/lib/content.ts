@@ -53,3 +53,17 @@ export function getTeaching(): TeachingData {
 export function getAchievements(): AchievementsData {
   return achievementsData;
 }
+
+/**
+ * Prefix root-relative public asset paths with Astro's configured `base`
+ * so links and downloads work under subpaths like `/Personal-Website/`.
+ */
+export function withBase(path: string): string {
+  if (!path || /^(https?:|mailto:|tel:|#|data:)/i.test(path)) {
+    return path;
+  }
+  const base = import.meta.env.BASE_URL.endsWith('/')
+    ? import.meta.env.BASE_URL
+    : `${import.meta.env.BASE_URL}/`;
+  return `${base}${path.replace(/^\/+/, '')}`;
+}
